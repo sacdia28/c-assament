@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\RESULT\RESULT\bin\Debug\RESULT.exe.config
+C:\Users\hp\Desktop\RESULT\RESULT\bin\Debug\RESULT.exe
+C:\Users\hp\Desktop\RESULT\RESULT\bin\Debug\RESULT.pdb
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.Form1.resources
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.Properties.Resources.resources
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.exe
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.pdb
+C:\Users\hp\Desktop\RESULT\RESULT\obj\Debug\RESULT.exe.config
